@@ -1,0 +1,75 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+}
+
+#map {
+  position: absolute;
+  top: 0;
+  right: 0;
+  width: 75%;
+  height: 100vh;
+}
+
+.sidebar {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 25%;
+  height: 100vh;
+  background: #111827;
+  color: white;
+  padding: 25px;
+  overflow: auto;
+  z-index: 1000;
+}
+
+.sidebar h1 {
+  margin-bottom: 15px;
+  font-size: 28px;
+}
+
+.sidebar p {
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+.sidebar h3 {
+  margin-top: 20px;
+  margin-bottom: 10px;
+}
+
+.sidebar label {
+  display: block;
+  margin-bottom: 12px;
+  cursor: pointer;
+}
+
+.sidebar select {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+.sidebar hr {
+  margin: 20px 0;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.info {
+  background: #1f2937;
+  padding: 15px;
+  border-radius: 10px;
+}
+
+.leaflet-popup-content {
+  font-size: 14px;
+  line-height: 1.5;
+}

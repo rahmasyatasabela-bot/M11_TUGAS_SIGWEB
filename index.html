@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>WebGIS Rahma Syatasabela Tugas M11</title>
+
+    <!-- Leaflet -->
+    <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+
+    <!-- Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Sidebar -->
+    <div class="sidebar">
+      <h1>🌍 WebGIS Gempa</h1>
+
+      <p>Visualisasi data spasial menggunakan layanan WMS dan WFS.</p>
+
+      <hr />
+
+      <h3>Layer Control</h3>
+
+      <label>
+        <input type="checkbox" id="toggleWMS" checked />
+        Layer WMS
+      </label>
+
+      <label>
+        <input type="checkbox" id="toggleWFS" checked />
+        Layer WFS
+      </label>
+
+      <hr />
+
+      <h3>Filter Data</h3>
+
+      <select id="stateFilter">
+        <option value="">Semua Negara Bagian</option>
+        <option value="Texas">Texas</option>
+        <option value="Florida">Florida</option>
+        <option value="Kansas">Kansas</option>
+      </select>
+
+      <hr />
+
+      <div class="info">
+        <h3>Informasi</h3>
+
+        <p>Klik layer WFS untuk melihat atribut.</p>
+
+        <p>Klik layer WMS untuk GetFeatureInfo.</p>
+      </div>
+    </div>
+
+    <!-- Map -->
+    <div id="map"></div>
+
+    <!-- Leaflet -->
+    <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+    <!-- Script -->
+    <script src="script.js"></script>
+  </body>
+</html>
